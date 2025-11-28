@@ -1,0 +1,260 @@
+{
+   "checksum": "420697ba6430bc3f3ab0bbf46060797a",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13408840383654269",
+            "date_last_used": "0",
+            "guid": "701b4780-7fe4-4f13-b7e7-06ed3c9e66ee",
+            "id": "33",
+            "name": "Amazon.co.uk - Online Shopping",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "http://www.amazon.com/gp/ubp/oneButton/config/redirectHome?tagbase=hpbk-ubpl&ref=aagateway-edgebook-hp",
+            "visit_count": 0
+         }, {
+            "date_added": "13408840383653992",
+            "date_last_used": "0",
+            "guid": "bf4d0107-255f-4441-98c1-db36cb077d3e",
+            "id": "32",
+            "name": "Express VPN",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=expressvpn&c=*&locale=en_us&pf=*&s=*&tp=edge",
+            "visit_count": 0
+         }, {
+            "date_added": "13408840383653662",
+            "date_last_used": "0",
+            "guid": "f22d3af7-a6b2-4020-9d85-e84ab4e47d99",
+            "id": "31",
+            "name": "McAfee Security",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.mcafee.com/consumer/v/browserfav/hp.html",
+            "visit_count": 0
+         }, {
+            "date_added": "13408840383652944",
+            "date_last_used": "0",
+            "guid": "5f890400-333f-403a-9b21-440676eefcdc",
+            "id": "30",
+            "name": "LastPass password manager",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=lastpass&c=222&locale=*&pf=*&tp=edge&TYPE=3",
+            "visit_count": 0
+         }, {
+            "date_added": "13408840244264368",
+            "date_last_used": "0",
+            "guid": "ad4c510c-0a77-4b80-b885-eab3e37622ec",
+            "id": "27",
+            "name": "Amazon.co.uk - Online Shopping",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "http://www.amazon.com/gp/ubp/oneButton/config/redirectHome?tagbase=hpbk-ubpl&ref=aagateway-edgebook-hp",
+            "visit_count": 0
+         }, {
+            "date_added": "13408840244264049",
+            "date_last_used": "0",
+            "guid": "9a0128ea-4d0c-4655-ace8-7e55e08de13d",
+            "id": "26",
+            "name": "Express VPN",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=expressvpn&c=*&locale=en_us&pf=*&s=*&tp=edge",
+            "visit_count": 0
+         }, {
+            "date_added": "13408840244263706",
+            "date_last_used": "0",
+            "guid": "c0e08257-fa28-4e98-bfea-d257c37de96a",
+            "id": "25",
+            "name": "McAfee Security",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.mcafee.com/consumer/v/browserfav/hp.html",
+            "visit_count": 0
+         }, {
+            "date_added": "13408840244262995",
+            "date_last_used": "0",
+            "guid": "850e6e62-a52e-4691-9538-f2dafb93d22c",
+            "id": "24",
+            "name": "LastPass password manager",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=lastpass&c=222&locale=*&pf=*&tp=edge&TYPE=3",
+            "visit_count": 0
+         }, {
+            "date_added": "13408840010584922",
+            "date_last_used": "0",
+            "guid": "074949ac-6a98-4eeb-a607-60fa29af381b",
+            "id": "21",
+            "name": "Amazon.co.uk - Online Shopping",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "http://www.amazon.com/gp/ubp/oneButton/config/redirectHome?tagbase=hpbk-ubpl&ref=aagateway-edgebook-hp",
+            "visit_count": 0
+         }, {
+            "date_added": "13408840010584743",
+            "date_last_used": "0",
+            "guid": "5dea77be-3335-4d86-b8f8-f4cb8cad0035",
+            "id": "20",
+            "name": "Express VPN",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=expressvpn&c=*&locale=en_us&pf=*&s=*&tp=edge",
+            "visit_count": 0
+         }, {
+            "date_added": "13408840010584562",
+            "date_last_used": "0",
+            "guid": "7d830841-06b4-466f-9359-d82b66e6fe35",
+            "id": "19",
+            "name": "McAfee Security",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.mcafee.com/consumer/v/browserfav/hp.html",
+            "visit_count": 0
+         }, {
+            "date_added": "13408840010584011",
+            "date_last_used": "0",
+            "guid": "54e3115a-5c94-4cf7-8b35-ef813388829f",
+            "id": "18",
+            "name": "LastPass password manager",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=lastpass&c=222&locale=*&pf=*&tp=edge&TYPE=3",
+            "visit_count": 0
+         }, {
+            "date_added": "13408769665160817",
+            "date_last_used": "0",
+            "guid": "fc057bbc-b799-486b-a2e5-2e35c6cd7c26",
+            "id": "15",
+            "name": "Amazon.co.uk - Online Shopping",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "http://www.amazon.com/gp/ubp/oneButton/config/redirectHome?tagbase=hpbk-ubpl&ref=aagateway-edgebook-hp",
+            "visit_count": 0
+         }, {
+            "date_added": "13408769665160472",
+            "date_last_used": "0",
+            "guid": "eb3d62fa-03ef-4966-8b95-46255ecebaf4",
+            "id": "14",
+            "name": "Express VPN",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=expressvpn&c=*&locale=en_us&pf=*&s=*&tp=edge",
+            "visit_count": 0
+         }, {
+            "date_added": "13408769665160030",
+            "date_last_used": "0",
+            "guid": "d8c919c4-b426-43a0-8dcd-246d65a56288",
+            "id": "13",
+            "name": "McAfee Security",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.mcafee.com/consumer/v/browserfav/hp.html",
+            "visit_count": 0
+         }, {
+            "date_added": "13408769665159101",
+            "date_last_used": "0",
+            "guid": "6721eeac-dbc0-4e32-af7a-4826b3909f9e",
+            "id": "12",
+            "name": "LastPass password manager",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=lastpass&c=222&locale=*&pf=*&tp=edge&TYPE=3",
+            "visit_count": 0
+         }, {
+            "date_added": "13408766695752871",
+            "date_last_used": "0",
+            "guid": "a8efe56d-b2c4-44bd-a37c-78df30f14e4a",
+            "id": "9",
+            "name": "Amazon.co.uk - Online Shopping",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "http://www.amazon.com/gp/ubp/oneButton/config/redirectHome?tagbase=hpbk-ubpl&ref=aagateway-edgebook-hp",
+            "visit_count": 0
+         }, {
+            "date_added": "13408766695752659",
+            "date_last_used": "0",
+            "guid": "62ab8b3f-e887-4ff5-a7be-fb27d51909f2",
+            "id": "8",
+            "name": "Express VPN",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=expressvpn&c=*&locale=en_us&pf=*&s=*&tp=edge",
+            "visit_count": 0
+         }, {
+            "date_added": "13408766695752420",
+            "date_last_used": "0",
+            "guid": "839b6cb9-f424-4531-8f13-802bcb949c6e",
+            "id": "7",
+            "name": "McAfee Security",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.mcafee.com/consumer/v/browserfav/hp.html",
+            "visit_count": 0
+         }, {
+            "date_added": "13408766695751844",
+            "date_last_used": "0",
+            "guid": "4547e864-bc47-4c8e-9918-9c2becf4c9fc",
+            "id": "6",
+            "name": "LastPass password manager",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=lastpass&c=222&locale=*&pf=*&tp=edge&TYPE=3",
+            "visit_count": 0
+         } ],
+         "date_added": "13408766695394423",
+         "date_last_used": "0",
+         "date_modified": "13408840383654269",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Barre des favoris",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13408766695394423",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Autres favoris",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13408766695394423",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Favoris de l’appareil mobile",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CkEKHgiIgQISCClrasyaAQAAKg4QABgBIAAoBjAAOABAABIAKhg1K21Nd3ZFLzFZemcxRGpoSEdVdVJnPT1IA6AGDBKOAQgBEokBChx5eEovNmZ2a2VjcjdrcDVFUXpCNHRXTHBkYkU9EiQwMmIxNzhiOC05NDY2LTVhNDktOGI1ZS02OTI5ODUyZTY5NjkYACAAKAAwxNDFj+YxOP7TxY/mMUD+08WP5jFKHGFSQ1dMZ2hGOWI1SW5xS0lEdnVKL2p2UWtGYz1aAGUAAAAAwj4CYAASjgEIAhKJAQocWWNTVG9udkVTUHdxQ3M0TDJjclZodjY4TDk4PRIkOGQ3NmRiZGItMDFjYS01MDgzLTkzNjktM2NhMGFjNWI0NjM0GAAgACgAMMXQxY/mMTib1MWP5jFAm9TFj+YxShxvUFZraHdCUmJWNjVLQ1dSMitJT05IV29PdTg9WgBlAAAAAMI+AmAAEo4BCAMSiQEKHG5qZ0R1ODhlQ3J2WHA4NnBEN2ZIR2NxRnA4OD0SJDZkMTRlZmZmLWY2YzQtNWI2YS1iZjVjLTI3MDEyNGY2OWFkYhgAIAAoADDK0MWP5jE419TFj+YxQNfUxY/mMUoceXpOQjAxY241NEE3Y1JVMHVUKy9QZ21UdFVvPVoAZQAAAADCPgJgADAAOAA=",
+   "version": 1
+}
